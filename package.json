@@ -1,0 +1,27 @@
+{
+  "name": "http-413-continuation",
+  "version": "0.1.0",
+  "description": "Personal Pi recovery extension for upstream HTTP 413 failures",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Richard Li",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/limars874/http-413-continuation.git"
+  },
+  "homepage": "https://github.com/limars874/http-413-continuation#readme",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
